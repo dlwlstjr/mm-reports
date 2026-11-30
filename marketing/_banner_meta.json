@@ -1,0 +1,38 @@
+{
+ "hero-mwycoge6-0o40": {
+  "title": "공공기관 AI 관제, 설계 기준부터 세워야 하는 이유",
+  "image": "https://storage.ex-em.com/static/homepage/hero-board/20261127-dfaa5c69-13a2-49fd-8036-1f2ca991a8fe.jpg",
+  "href": "/blog/public-solution-market-2026-survey",
+  "end": ""
+ },
+ "hero-mw07v51n-a0a0": {
+  "title": "범정부 정보시스템 예방점검 인사이트 리포트",
+  "image": "https://storage.ex-em.com/static/homepage/hero-board/20261104-06ff8ac0-e9e5-475e-b7ca-1063005ddbf9.jpg",
+  "href": "/resource/whitepaper",
+  "end": ""
+ },
+ "hero-mw07smxg-jorh": {
+  "title": "SQL 튜닝 자동화, ExTuner AI 출시",
+  "image": "https://storage.ex-em.com/static/homepage/hero-board/20261104-e2d51803-5704-4034-b602-771cda0670db.jpg",
+  "href": "/service/extuner",
+  "end": ""
+ },
+ "hero-mw07w6mx-lxuo": {
+  "title": "AI에게 내 일을 전부 맡길 수 있을까",
+  "image": "https://storage.ex-em.com/static/homepage/hero-board/20261119-9420131b-edb6-4629-9fd7-20120a417e00.jpg",
+  "href": "/blog/ai-replace-myself-experiment",
+  "end": ""
+ },
+ "hero-mw07tur0-l0fk": {
+  "title": "실시간 모니터링만으로는 왜 원인을 찾기 어려웠을까",
+  "image": "https://storage.ex-em.com/static/homepage/hero-board/20261104-6f95ee2c-3dc8-4039-9d22-99644a09c5c3.jpg",
+  "href": "/blog/maxgauge-exemone-case-study-kbank",
+  "end": ""
+ },
+ "hero-mw07vnvw-c1xq": {
+  "title": "망 분리 환경에서도 바이브 코딩으로 배포까지",
+  "image": "https://storage.ex-em.com/static/homepage/hero-board/20261119-c9c04cb2-d5fd-4ceb-8b2b-be0a34b41d10.jpg",
+  "href": "https://ex-em.com/blog/woodpecker-vibe-coding-air-gapped",
+  "end": ""
+ }
+}
